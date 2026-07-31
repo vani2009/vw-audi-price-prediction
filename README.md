@@ -41,7 +41,7 @@ vw-audi-price-prediction/
 ## Setup
 
 ```bash
-git clone https://github.com/<your-username>/vw-audi-price-prediction.git
+git clone https://github.com/vani2009/vw-audi-price-prediction.git
 cd vw-audi-price-prediction
 pip install -r requirements.txt
 ```
